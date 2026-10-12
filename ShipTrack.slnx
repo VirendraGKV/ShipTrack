@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ShipTrack.API/ShipTrack.API.csproj" />
+  <Project Path="ShipTrack.Application/ShipTrack.Application.csproj" />
+  <Project Path="ShipTrack.Domain/ShipTrack.Domain.csproj" />
+  <Project Path="ShipTrack.Infrastructure/ShipTrack.Infrastructure.csproj" />
+</Solution>
