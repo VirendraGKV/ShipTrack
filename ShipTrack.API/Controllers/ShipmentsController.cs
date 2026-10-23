@@ -1,12 +1,14 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.RateLimiting;
 using ShipTrack.Application.DTOs.Shipments;
 using ShipTrack.Application.Interfaces;
 using ShipTrack.Domain.Entities;
 
 namespace ShipTrack.API.Controllers
 {
+    [EnableRateLimiting("GeneralPolicy")]
     [ApiController]
     [Route("api/[controller]")]
     public class ShipmentsController : ControllerBase
